@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/components/order-list/order-list.component.css"],
+  "sourcesContent": [".card {\n  background: white;\n  border-radius: 12px;\n  padding: 18px;\n  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);\n}\n\n.header-row {\n  display: flex;\n  justify-content: space-between;\n  gap: 12px;\n  align-items: center;\n}\n\nbutton {\n  border: 0;\n  background: #475467;\n  color: white;\n  border-radius: 8px;\n  padding: 10px 14px;\n}\n\ntable {\n  width: 100%;\n  border-collapse: collapse;\n}\n\nth,\ntd {\n  padding: 10px;\n  border-bottom: 1px solid #edf0f4;\n  text-align: left;\n}\n\n.error {\n  color: #b42318;\n}\n"],
+  "mappings": ";AAAA,CAAC;AACC,cAAY;AACZ,iBAAe;AACf,WAAS;AACT,cAAY,EAAE,IAAI,KAAK,KAAK,CAAC,EAAE,CAAC,EAAE,CAAC,EAAE;AACvC;AAEA,CAAC;AACC,WAAS;AACT,mBAAiB;AACjB,OAAK;AACL,eAAa;AACf;AAEA;AACE,UAAQ;AACR,cAAY;AACZ,SAAO;AACP,iBAAe;AACf,WAAS,KAAK;AAChB;AAEA;AACE,SAAO;AACP,mBAAiB;AACnB;AAEA;AACA;AACE,WAAS;AACT,iBAAe,IAAI,MAAM;AACzB,cAAY;AACd;AAEA,CAAC;AACC,SAAO;AACT;",
+  "names": []
+}

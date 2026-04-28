@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/components/order-form/order-form.component.css"],
+  "sourcesContent": [".card {\n  background: white;\n  border-radius: 12px;\n  padding: 18px;\n  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);\n}\n\nform {\n  display: grid;\n  gap: 12px;\n}\n\nlabel {\n  display: grid;\n  gap: 6px;\n}\n\ninput {\n  padding: 10px;\n  border: 1px solid #cfd4dc;\n  border-radius: 8px;\n}\n\nbutton {\n  border: 0;\n  background: #16a34a;\n  color: white;\n  border-radius: 8px;\n  padding: 10px 14px;\n}\n\nbutton:disabled {\n  opacity: 0.6;\n}\n\n.success {\n  color: #027a48;\n}\n\n.error {\n  color: #b42318;\n}\n"],
+  "mappings": ";AAAA,CAAC;AACC,cAAY;AACZ,iBAAe;AACf,WAAS;AACT,cAAY,EAAE,IAAI,KAAK,KAAK,CAAC,EAAE,CAAC,EAAE,CAAC,EAAE;AACvC;AAEA;AACE,WAAS;AACT,OAAK;AACP;AAEA;AACE,WAAS;AACT,OAAK;AACP;AAEA;AACE,WAAS;AACT,UAAQ,IAAI,MAAM;AAClB,iBAAe;AACjB;AAEA;AACE,UAAQ;AACR,cAAY;AACZ,SAAO;AACP,iBAAe;AACf,WAAS,KAAK;AAChB;AAEA,MAAM;AACJ,WAAS;AACX;AAEA,CAAC;AACC,SAAO;AACT;AAEA,CAAC;AACC,SAAO;AACT;",
+  "names": []
+}

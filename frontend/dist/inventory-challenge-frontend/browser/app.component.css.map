@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/app.component.css"],
+  "sourcesContent": [".app-header {\n  padding: 24px;\n  background: #202938;\n  color: white;\n}\n\n.app-header h1 {\n  margin: 0 0 6px;\n}\n\n.app-header p {\n  margin: 0;\n  opacity: 0.85;\n}\n\n.layout {\n  display: grid;\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n  gap: 16px;\n  padding: 24px;\n}\n\n.wide {\n  grid-column: 1 / -1;\n}\n\n@media (max-width: 900px) {\n  .layout {\n    grid-template-columns: 1fr;\n  }\n}\n"],
+  "mappings": ";AAAA,CAAC;AACC,WAAS;AACT,cAAY;AACZ,SAAO;AACT;AAEA,CANC,WAMW;AACV,UAAQ,EAAE,EAAE;AACd;AAEA,CAVC,WAUW;AACV,UAAQ;AACR,WAAS;AACX;AAEA,CAAC;AACC,WAAS;AACT,yBAAuB,OAAO,CAAC,EAAE,OAAO,CAAC,EAAE;AAC3C,OAAK;AACL,WAAS;AACX;AAEA,CAAC;AACC,eAAa,EAAE,EAAE;AACnB;AAEA,OAAO,CAAC,SAAS,EAAE;AACjB,GAZD;AAaG,2BAAuB;AACzB;AACF;",
+  "names": []
+}

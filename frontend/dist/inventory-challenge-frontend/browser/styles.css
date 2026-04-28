@@ -1,0 +1,21 @@
+/* src/styles.css */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f6f7fb;
+  color: #222;
+}
+button,
+input,
+select {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+
+/* angular:styles/global:styles */
+/*# sourceMappingURL=styles.css.map */

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/styles.css"],
+  "sourcesContent": ["* {\n  box-sizing: border-box;\n}\n\nbody {\n  margin: 0;\n  font-family: Arial, sans-serif;\n  background: #f6f7fb;\n  color: #222;\n}\n\nbutton,\ninput,\nselect {\n  font: inherit;\n}\n\nbutton {\n  cursor: pointer;\n}\n"],
+  "mappings": ";AAAA;AACE,cAAY;AACd;AAEA;AACE,UAAQ;AACR,eAAa,KAAK,EAAE;AACpB,cAAY;AACZ,SAAO;AACT;AAEA;AACA;AACA;AACE,QAAM;AACR;AAEA;AACE,UAAQ;AACV;",
+  "names": []
+}
